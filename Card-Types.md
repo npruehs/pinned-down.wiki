@@ -35,3 +35,15 @@ Starships are required to face the enemy attacks every turn. They use their _pow
 ![https://github.com/npruehs/pinned-down/blob/master/resource/png/cards/01%20Premiere/Red%20Wing/Starship/Ardor.png](Ardor)
 
 No player may have more than three starships in play at any time.
+
+# Locations
+
+Location cards are used to illustrate the journey the player fleet makes. If the players have covered a _distance_ of ten or more and survive the turn, they win the game.
+
+![Rahra Asteroid Belt](https://github.com/npruehs/pinned-down/blob/master/resource/png/cards/01%20Premiere/Location/Rahra%20Asteroid%20Belt.png)
+
+# Damage Cards
+
+Damage cards are put below damaged starships, reducing their power and capacity values. Most damage cards have an additional effect, like preventing the ship from overloading or from gaining any power bonuses.
+
+![Engine Room Hit](https://github.com/npruehs/pinned-down/blob/master/resource/png/cards/01%20Premiere/Damage/Engine%20Room%20Hit.png)
