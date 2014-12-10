@@ -1,0 +1,1 @@
+The players win if they succeed in carrying out enough jumps to cover a distance of ten or more. They lose if all of their agships are destroyed, or if any card explicitly says so.
