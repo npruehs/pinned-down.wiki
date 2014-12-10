@@ -9,3 +9,7 @@
 1. [Card Types](https://github.com/npruehs/pinned-down/wiki/Card-Types)
 1. [Turn Sequence](https://github.com/npruehs/pinned-down/wiki/Turn-Sequence)
 1. [Keywords](https://github.com/npruehs/pinned-down/wiki/Keywords)
+1. [Other Important Rules](https://github.com/npruehs/pinned-down/wiki/Other-Important-Rules)
+1. [Deck Construction Rules](https://github.com/npruehs/pinned-down/wiki/Deck-Construction-Rules)
+1. [Inspirations](https://github.com/npruehs/pinned-down/wiki/Inspirations)
+1. [Design History](https://github.com/npruehs/pinned-down/wiki/Design-History)
