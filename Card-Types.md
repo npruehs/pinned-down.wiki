@@ -32,7 +32,7 @@ Just like characters, equipment cards can be deployed to any starship of a playe
 
 Starships are required to face the enemy attacks every turn. They use their _power_ value to fight against attacking ships during the attack phase. Starships can carry the number of characters and/or equipment cards specified by their _capacity_ value.
 
-![https://github.com/npruehs/pinned-down/blob/master/resource/png/cards/01%20Premiere/Red%20Wing/Starship/Ardor.png](Ardor)
+![Ardor](https://github.com/npruehs/pinned-down/blob/master/resource/png/cards/01%20Premiere/Red%20Wing/Starship/Ardor.png)
 
 No player may have more than three starships in play at any time.
 
