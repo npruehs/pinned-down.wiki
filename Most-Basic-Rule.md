@@ -1,0 +1,1 @@
+A card's game text takes precedence over these rules. Always.
