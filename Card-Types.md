@@ -10,7 +10,7 @@ The _card lore_, _index_ and _copyright note_ have no effect on the game.
 
 Characters can be deployed to any starship of any player's fleet and provide special abilities like playing cards from the draw deck or retrieving cards from the discard pile. They can move to any other player starship on the table.
 
-[Chief Engineer Cantrell](https://github.com/npruehs/pinned-down/blob/master/resource/png/cards/01%20Premiere/Blue%20Wing/Character/Chief%20Engineer%20Cantrell.png)
+![Chief Engineer Cantrell](https://github.com/npruehs/pinned-down/blob/master/resource/png/cards/01%20Premiere/Blue%20Wing/Character/Chief%20Engineer%20Cantrell.png)
 
 Some characters are _captains_ of specific starships: They increase the power of their ships by two while aboard.
 
