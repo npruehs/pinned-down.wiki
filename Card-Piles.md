@@ -6,7 +6,7 @@ The _hand_of each player contains the cards he or she may play during the main p
 
 Every time a player is forced to discard a card, either from play or from his or her hand, that card goes to that player's _discard pile_. All player ships that are destroyed in battle go to their owning player's _destroyed pile_. No player may play copies of unique ships in destroyed piles. Players may have a look at their discard and destroyed piles at any time.
 
-The _attack deck _contains all cards that represent the opposition the players have to face. The players must not look at the cards in the attack deck at any time unless a card allows them to.
+The _attack deck_ contains all cards that represent the opposition the players have to face. The players must not look at the cards in the attack deck at any time unless a card allows them to.
 
 Whenever an attack event or an attacking starship is discarded, that card is put on the _attack discard pile_. If a card needs to be drawn from the attack deck and the attack deck is empty, the attack discard pile is shuffled and makes up the new attack deck.
 
