@@ -12,7 +12,7 @@ Players may do each of the following things, in any order:
 # Jump Phase
 
 All players add threat equal to their starships' upkeep values (see subsection
-[upkeep](upkeep).
+[upkeep](upkeep)).
 
 After that, the players reveal the top two cards of the location deck and pick one location to jump to. The picked location is referred to as the _current location_ of the player fleet, and its game text takes effect immediately, replacing the game text of the previous location.
 
