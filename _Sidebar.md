@@ -7,3 +7,5 @@
 1. [Card Piles](https://github.com/npruehs/pinned-down/wiki/Card-Piles)
 1. [Game Setup](https://github.com/npruehs/pinned-down/wiki/Game-Setup)
 1. [Card Types](https://github.com/npruehs/pinned-down/wiki/Card-Types)
+1. [Turn Sequence](https://github.com/npruehs/pinned-down/wiki/Turn-Sequence)
+1. [Keywords](https://github.com/npruehs/pinned-down/wiki/Keywords)
