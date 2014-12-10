@@ -1,0 +1,1 @@
+The minimum draw deck size is 30 cards. A deck must not contain any card more than four times. Every deck has to contain a flagship; the flagship does not count towards the 30-card-threshold.
