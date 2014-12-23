@@ -12,4 +12,5 @@
 1. [Other Important Rules](https://github.com/npruehs/pinned-down/wiki/Other-Important-Rules)
 1. [Deck Construction Rules](https://github.com/npruehs/pinned-down/wiki/Deck-Construction-Rules)
 1. [Inspirations](https://github.com/npruehs/pinned-down/wiki/Inspirations)
+1. [Ideas](https://github.com/npruehs/pinned-down/wiki/Ideas)
 1. [Design History](https://github.com/npruehs/pinned-down/wiki/Design-History)
