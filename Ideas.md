@@ -73,6 +73,7 @@
 * Machines and Madness
 * Hideous
 * Dreamless Sleep
+* Tenacity
 
 Fantasy Creatures as ship names
 
