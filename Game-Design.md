@@ -34,14 +34,20 @@ Just as every game designer, I want Pinned Down to provide the best possible gam
 * Location Options
 * Damage From Ship Battles
 
-## Lens 5: Endogenous Value
+## Lens #5: Endogenous Value
 
 * Cards are valuable to the player
 * Promo Cards are more valuable than regular cards
 * Earning new cards feeds player motivation to play the game (apart from wanting to try them out)
 
-## Lens 6: Problem Solving
+## Lens #6: Problem Solving
 
 * Problem: Finding optimal assignment, resolving fights without taking damage
 * New Problems: Created by shuffling decks, adding new cards (for both players and/or enemies)
 
+## Lens #7: Elemental Tetrad
+
+* Aesthetics: Common card backgrounds, well-known card design approaches
+* Story: Lore of each card
+* Mechanics: Card game mechanics like drawing cards and shuffling decks
+* Technology: Touch controls for natural card game feeling
