@@ -1,2 +1,28 @@
 Just as every game designer, I want Pinned Down to provide the best possible game experience for everybody. Here, I'm going to use [Jesse Schell's lenses](http://books.google.de/books/about/The_art_of_game_design.html?id=LP5xOYMjQKQC) to answer crucial questions and to support all design decisions I make.
 
+## Lens #1: Essential Experience
+
+* Puzzling Out Plans
+  * Essential: anticipation, feeling of tactical manoeuvring
+  * In Similar Games: seed phase in Star Trek CCG
+  * In Pinned Down: deckbuilding, choosing starting starships and characters
+* Testing Your Deck
+  * Essential: getting something "for free" feels good, feels like gaining an advantage
+  * In Similar Games: play for free, download in Star Trek CCG
+  * In Pinned Down: play from your draw deck, reduce threat
+* Revealing Enemy Plans
+  * Essential: feeling smart
+  * In Similar Games: scanning dilemmas in Star Trek CCG
+  * In Pinned Down: peeking at enemy attack deck
+* Overcoming Opposition
+  * Essential: tackling and mastering challenges feels great
+  * In Similar Games: solving dilemmas in Star Trek CCG
+  * In Pinned Down: nullifying attack effects, winning ship battles
+* Scoring Points
+  * Essential: getting anything always feels good
+  * In Similar Games: solving missions, scoring objectives in Star Trek CCG
+  * In Pinned Down: increasing distance, scoring points
+* Be A Starship Captain
+  * Essential: feeling of tactical manoeuvring, imagining space fights
+  * In Similar Games: tactic cards in Star Trek CCG
+  * In Pinned Down: assigning ships, playing fight effects and shouting their names
