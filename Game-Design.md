@@ -26,3 +26,22 @@ Just as every game designer, I want Pinned Down to provide the best possible gam
   * Essential: feeling of tactical manoeuvring, imagining space fights
   * In Similar Games: tactic cards in Star Trek CCG
   * In Pinned Down: assigning ships, playing fight effects and shouting their names
+
+## Lens #2: Surprise
+
+* Drawing Cards
+* Enemy Attacks
+* Location Options
+* Damage From Ship Battles
+
+## Lens 5: Endogenous Value
+
+* Cards are valuable to the player
+* Promo Cards are more valuable than regular cards
+* Earning new cards feeds player motivation to play the game (apart from wanting to try them out)
+
+## Lens 6: Problem Solving
+
+* Problem: Finding optimal assignment, resolving fights without taking damage
+* New Problems: Created by shuffling decks, adding new cards (for both players and/or enemies)
+
