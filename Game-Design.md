@@ -58,3 +58,7 @@ Just as every game designer, I want Pinned Down to provide the best possible gam
 * awesome name
 * lore
 * art
+
+# Feedback Form
+
+https://docs.google.com/forms/d/1U2NhENrq9cx4NO6Jz1g4FGBgwNy6UC8vW3KKNW3GBVc/edit
