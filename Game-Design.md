@@ -52,7 +52,7 @@ Just as every game designer, I want Pinned Down to provide the best possible gam
 * Mechanics: Card game mechanics like drawing cards and shuffling decks
 * Technology: Touch controls for natural card game feeling
 
-## Card Design Checklist
+# Card Design Checklist
 
 * fun: synergy? granting something "for free"? reducing threat? revealing attack deck? nullifying effects? increasing power?
 * awesome name
