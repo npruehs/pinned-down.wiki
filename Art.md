@@ -15,7 +15,7 @@ Olga: http://portfolio.asurocks.de/
 * Archy
 * Mathias Fischer:
 * Yuri: http://yuryschicker.com/
-* Daniel Thiele: http://dproject-dman.deviantart.com/
+* Daniel Thiele: http://danielthiele.blogspot.de/
 
 * Rebecca
 * Noody
