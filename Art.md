@@ -59,3 +59,7 @@ Olga: http://portfolio.asurocks.de/
 * Tobi Trebelja
 * Laila
 * Stefan Akin: http://www.artstation.com/artist/stefanak3
+
+## References
+
+https://itunes.apple.com/us/app/galaxy-on-fire-alliances/id663268267?mt=8
