@@ -40,7 +40,7 @@ Olga: http://portfolio.asurocks.de/
 * Sven Liebich
 * Irina
 * Jo Lott
-* Sarah Wagemann
+* Sarah Wagemann: http://affenartig.tumblr.com/
 * Katja
 * Marco Hüllen
 * Regina Haselhorst: http://www.reginahaselhorst.com/
