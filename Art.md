@@ -12,8 +12,8 @@ Olga: http://portfolio.asurocks.de/
 * Helge C. Balzer: http://ars-atra.com/
 * Micha
 * Stefan Wacker: http://wackerstefan.blogspot.de/
-* Archy
-* Mathias Fischer:
+* Archy: http://www.manuelvormwald.com/
+* Mathias Fischer: http://neonroamer.com/
 * Yuri: http://yuryschicker.com/
 * Daniel Thiele: http://danielthiele.blogspot.de/
 
@@ -22,14 +22,14 @@ Olga: http://portfolio.asurocks.de/
 * Jeff
 * Maren
 * Jenny Isler
-* Kick
+* Kick: http://steffikick.tumblr.com/
 * Jojo
 * Jojo (Simone)
 * Malin
 * Poki
-* Marius
+* Marius: http://www.marius-pawlitza.de/
 * Caro
-* Daniel Wallner
+* Daniel Wallner: http://www.herrwallner.net/
 * Fabi
 * Gunnar
 * Matt
