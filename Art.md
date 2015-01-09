@@ -16,13 +16,14 @@ Olga: http://portfolio.asurocks.de/
 * Mathias Fischer: http://neonroamer.com/
 * Yuri: http://yuryschicker.com/
 * Daniel Thiele: http://danielthiele.blogspot.de/
+* Kick: http://steffikick.tumblr.com/
+* Jenny Harder: http://www.jennyharder.com/
 
 * Rebecca
 * Noody
 * Jeff
 * Maren
 * Jenny Isler
-* Kick: http://steffikick.tumblr.com/
 * Jojo
 * Jojo (Simone)
 * Malin
@@ -44,7 +45,6 @@ Olga: http://portfolio.asurocks.de/
 * Katja
 * Marco Hüllen
 * Regina Haselhorst: http://www.reginahaselhorst.com/
-* Jenny Harder: http://www.jennyharder.com/
 * Tim
 * Binji
 * Mandy
