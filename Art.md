@@ -25,7 +25,7 @@ Olga: http://portfolio.asurocks.de/
 * Maren
 * Jenny Isler
 * Jojo
-* Jojo (Simone)
+* Jojo (Simone): http://jojobarsitems.blogspot.de/
 * Malin
 * Poki
 * Marius: http://www.marius-pawlitza.de/
