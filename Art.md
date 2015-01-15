@@ -37,7 +37,7 @@ Olga: http://portfolio.asurocks.de/
 * Simone
 * Melli
 * Amanda
-* Stephan Mangelsen
+* Stephan Mangelsen: http://www.art-design-mangelsen.de/
 * Sven Liebich
 * Irina
 * Jo Lott
