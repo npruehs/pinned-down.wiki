@@ -54,6 +54,7 @@ Just as every game designer, I want Pinned Down to provide the best possible gam
 
 # Card Design Checklist
 
+* co-op?
 * fun: synergy? granting something "for free"? reducing threat? revealing attack deck? nullifying effects? increasing power?
 * awesome name
 * lore
