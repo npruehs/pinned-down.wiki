@@ -77,6 +77,7 @@
 * Captain on the Bridge
 * insidious
 * Vigilance
+* Impasse
 
 Fantasy Creatures as ship names
 
