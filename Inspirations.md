@@ -1,3 +1,5 @@
+# Game Design
+
 Fans will note that Pinned Down is clearly inspired by the Lord of the Rings Trading Card Game by Decipher Inc., definitely the greatest trading card game I've ever played. Credit must be paid.
 
 The player fleets are led by a flagship of their choice and pass different locations on their journey. Their ships are enhanced by equipment and effects, and every time the players lose a fight, their ships get damaged and have to be repaired. They can overload their ships to gain special benefits, and there's no way of recovering destroyed ships at all. The stronger the players get, the greater is the opposition they have to face as they advance.
@@ -7,3 +9,123 @@ The main difference between the two games is that Pinned Down is cooperative, wh
 Other mechanics like cloaking ships, having them enhanced by their matching commander or reducing their attributes by damage cards are derived from similar mechanics in the Star Trek Customizable Card Game, another great trading card game by Decipher. The initial version of Pinned Down contained some kind of location spaceline and additional challenges to be solved using the teamwork values of characters, too, but these mechanics have been removed because they didn't really seem to add fun to the game. The focus of Pinned Down clearly is on collaborating, on discussing decisions and planning the use of limited resources, as well as finding clever ship fight assignments.
 
 The terms battle destiny and upkeep are borrowed from the Star Wars Customizable Card Game and Magic: The Gathering, respectively. Giving the players the chance to choose the location to jump to pretty much works like in Battlestar Galactica: The Board Game, and the idea of assigning different roles to the players has been taken from Pandemic. Both are amazing (semi-)cooperative games that led to the idea of creating this game.
+
+# World Design
+
+## Universes
+
+* Wing Commander
+* Babylon 5
+* EVE Online
+* Freelancer
+* Star Trek
+* Star Wars
+* Conflict Freespace
+* Battlestar Galactica
+* Master of Orion
+
+## Races
+
+* KILRATHI
+* CENTAURI
+* DRAKH
+* TERRANS
+* MINBARI
+* NARN
+* VORLONS
+* AMARR
+* CALDARI
+* MINMATAR
+* PAKMARRA
+* ABBAI
+* BRAKIRI
+* DILGAR
+* DRAZI
+* GOBLYNS
+* MARKAB
+* VENDRIZI
+* VREE
+* DOMKAVASH
+* AMACARIANS
+* ANDORIANS
+* ANTARANS
+* ARCADIANS
+* BAJORANS
+* BOLIANS
+* CARDASSIANS
+* EDOSIANS
+* FERENGI
+* JEMHADAR
+* KLINGONS
+* ROMULANS
+* VORTA
+* ABYSSINS
+* AMANIN
+* ANSIONIANS
+* ANZATI
+* ARCONA
+* ARKANIANS
+* ARUZANS
+* BOTHANS
+* CAAMASI
+* CATHAR
+* DANTARI
+* DROVIANS
+* ELOMS
+* EWOKS
+* FEEORIN
+* FERROANS
+* GAMORREAN
+* GENDAI
+* GIZKA
+* GORITH
+* GOROG
+* GUNGANS
+* HABASSA
+* HIMORANS
+* HUMANS
+* IRIDONIANS
+* ITHORIANS
+* KALEESH
+* KELDOR
+* KIRDANS
+* LETAKI
+* MANDALORIANS
+* MIRIALAN
+* CALAMARI
+* PALOWICK
+* PAUAN
+* PSADAN
+* QUERMIAN
+* RAKATA
+* ROONANS
+* SAURIN
+* SELKATH
+* SITH
+* SULLUSTAN
+* TALORTAI
+* THEELIN
+* TOGORIANS
+* TUNROTH
+* TWILEK
+* UTAI
+* VAGAARI
+* VEKNOIDS
+* VODRANS
+* VRATIX
+* WHALADONS
+* WOOKIES
+* ZABRAK
+* SHIVANS
+* ALKARI
+* MEKLARS
+* BULRATHI
+* MRRSHANS
+* DARLOKS
+* PSILONS
+* ELERIANS
+* SAKKRAS
+* GNOLAMS
+* SILICOIDS
+* TRILARIANS
+* KLACKONS
