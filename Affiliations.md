@@ -20,3 +20,28 @@ The whole fleet is supported by the men and women aboard the green wing's ships
 
 * repairing
 * retrieving cards from the discard pile
+
+## Mood Pictures
+
+![EVE Online Badger](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Terran/800px-BadgerMkII2.jpg)
+![EVE Online Mammoth](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Terran/800px-Mammoth1.jpg)
+![EVE Online Ragnarok](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Terran/800px-Ragnarok3.png)
+![Freelancer Terran Battleship](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Terran/Battleship_Missouri.jpg)
+![Hyperion](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Terran/Hyperion1.jpg)
+![Freelancer Osiris](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Terran/Osiris-s.png)
+![Babylon 5 Omega Destroyer](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Terran/destroyer_omega.jpg)
+![Babylon 5 Warlock Destroyer](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Terran/destroyer_warlock.jpg)
+![Wing Commander Destroyer](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Terran/wc3confeddestroyer.png)
+
+# Enemy
+
+## Mood Pictures
+
+
+![EVE Online Coercer](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/800px-Coercer1.jpg)
+![EVE Online Executioner](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/800px-Executioner1.jpg)
+![EVE Online Inquisitor](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/800px-Inquisitor1.jpg)
+![EVE Online Malediction](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/800px-Malediction1.jpg)
+![Star Trek Klingon Vor'Cha](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/IKS_Bortas_in_orbit_of_Qonos.jpg)
+[https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/Jem'Hadar_battle_cruiser.jpg](Star Trek Jem'Hadar Battleship)
+![Freespace Moloch](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/Scvmoloch-old.jpg)
