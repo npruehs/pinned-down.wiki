@@ -58,5 +58,5 @@ modify the attacker's threat costs.
 # February 14, 2015
 
 * Equipment has been removed from the game. Equipment effects have been moved to Character and Effect cards to reduce overall game complexity.
-* Characters are played at the very beginning of the game. Starships have been removed from player decks. This is because playing characters, starships or equipment cards never actually was an interesting decision to make.
+* Characters are played at the very beginning of the game. Starships have been removed from player decks. This is because playing characters, starships or equipment cards never actually was an interesting decision to make. Players draw only one card per turn.
 * Jump Phase is now the last turn phase. This is easier to explain by lore, and reduces the number of different turn phases by one.
