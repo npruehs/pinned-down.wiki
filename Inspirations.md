@@ -26,7 +26,7 @@ The terms battle destiny and upkeep are borrowed from the Star Wars Customizable
 * Freelancer: http://www.discoverygc.com/wiki/Ship_Portal
 * Star Trek
 * Star Wars
-* Conflict Freespace
+* Conflict Freespace: http://www.hard-light.net/wiki/index.php/FreeSpace_2_Ship_Database
 * Battlestar Galactica
 * Master of Orion
 
