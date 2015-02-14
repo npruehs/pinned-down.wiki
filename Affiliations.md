@@ -8,12 +8,16 @@ The blue wing makes up the military backbone of the fleet. Their cruisers and b
  
 * fighting
 
+Blue Wing starship names are inspired by powerful positive abstract concepts, such as Faith or Justice.
+
 ### Green Wing
 
 The whole fleet is supported by the men and women aboard the green wing's ships. It's them who ensure that the fleet doesn't fall apart and that most of them will reach their destination in one piece.
 
 * repairing
 * retrieving cards from the discard pile
+
+Green Wing starship names are inspired by big capital cities back on Earth, such as Moscow or Washington.
 
 ### Purple Wing
 
@@ -23,6 +27,8 @@ The main tasks of purple wing are recon and covert ops. Their ships excel at sco
 *  peeking at the top cards of the location deck
 *  threat control
 *  cloaking
+
+Purple Wing starship names are inspired by fantasy creatures, such as Pegasus or Golem.
 
 ## Starships
 
