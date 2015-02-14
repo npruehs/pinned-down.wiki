@@ -94,6 +94,7 @@
 * Call for Reinforcements (Add (x)).
 * That Was Close (Free is power is equal. Power +1. Don't discard enemy).
 * Ms. Mullen
+* Eyes and Ears
 
 Fantasy Creatures as ship names
 
