@@ -96,8 +96,6 @@
 * Ms. Mullen
 * Eyes and Ears
 
-Fantasy Creatures as ship names
-
 ## Mechanics
 
 * **Tracker.** Not discarded in Wrap-Up Phase.
@@ -113,6 +111,7 @@ Fantasy Creatures as ship names
 * Admiral’s Order
 * Captain’s Order
 * Starfighters + Pilots (Space Superiority, ...) + Flaks
+* Greek god names and fighter squad designations
 
 Raid + Boss (Superweapon? –ship?) + Escort Ships ----> Objective Cards
 
