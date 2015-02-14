@@ -7,12 +7,6 @@ Players may do each of the following things, in any order:
 * Play effects and handle them, adding threat.
 * Use special powers of any character or starship cards.
 
-# Jump Phase
-
-All players add threat equal to their starships' upkeep values (see [Upkeep](https://github.com/npruehs/pinned-down/wiki/Keywords#upkeep)).
-
-After that, the players reveal the top two cards of the location deck and pick one location to jump to. The picked location is referred to as the _current location_ of the player fleet, and its game text takes effect immediately, replacing the game text of the previous location.
-
 # Attack Phase
 
 At the beginning of the attack phase, add two threat for each location and one threat for each player starship on the table.
@@ -35,7 +29,11 @@ The players resolve all fights, one at a time, in an order decided by them. Each
 * If the total power of the player ships is less than or equal to the total power of the enemy ones, all player ships in that fight are _damaged_: For each ship damaged this way, the players draw a cards from the damage deck. These cards take effect immediately. If the total number of characters and/or equipment cards exceeds a damaged ship's capacity, they have to be discarded at random until the capacity restrictions are met again. Damage cards remain until the ship is repaired. As soon as the structure of a ship is reduced to 0, it is destroyed.
 * If the total power of the enemy ships in a fight is at least double the total power of the player ones, the players are _overpowered_ and all of their ships participating in that fight are destroyed immediately.
 
-# Wrap-Up Phase
+# Jump Phase
+
+All players add threat equal to their starships' upkeep values (see [Upkeep](https://github.com/npruehs/pinned-down/wiki/Keywords#upkeep)).
+
+After that, the players reveal the top two cards of the location deck and pick one location to jump to. The picked location is referred to as the _current location_ of the player fleet, and its game text takes effect immediately, replacing the game text of the previous location.
 
 Each player may discard any card and then draws cards until he or she has at least four cards in the hand.
 
