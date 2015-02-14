@@ -1,12 +1,4 @@
 # Terran
-## Purple Wing
-
-The main tasks of purple wing are recon and covert ops. Their ships excel at scouting unknown space and enemy fleet movements while hiding the whole fleet from enemy sensors.
-
-*  peeking at the top cards of the attack deck
-*  peeking at the top cards of the location deck
-*  threat control
-*  cloaking
 
 ## Blue Wing
 
@@ -20,6 +12,15 @@ The whole fleet is supported by the men and women aboard the green wing's ships
 
 * repairing
 * retrieving cards from the discard pile
+
+## Purple Wing
+
+The main tasks of purple wing are recon and covert ops. Their ships excel at scouting unknown space and enemy fleet movements while hiding the whole fleet from enemy sensors.
+
+*  peeking at the top cards of the attack deck
+*  peeking at the top cards of the location deck
+*  threat control
+*  cloaking
 
 ## Mood Pictures
 
