@@ -10,6 +10,12 @@ Other mechanics like cloaking ships, having them enhanced by their matching comm
 
 The terms battle destiny and upkeep are borrowed from the Star Wars Customizable Card Game and Magic: The Gathering, respectively. Giving the players the chance to choose the location to jump to pretty much works like in Battlestar Galactica: The Board Game, and the idea of assigning different roles to the players has been taken from Pandemic. Both are amazing (semi-)cooperative games that led to the idea of creating this game.
 
+## Card Lists
+
+* Star Trek CCG: http://www.trekcc.org/1e/index.php?id=122
+* Star Wars CCG: http://www.starwarsccg.org/cardlists/PremiereType.html
+* Lord of the Rings TCG: http://lotrtcgwiki.com/wiki/start
+
 # World Design
 
 ## Universes
