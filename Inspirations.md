@@ -14,10 +14,10 @@ The terms battle destiny and upkeep are borrowed from the Star Wars Customizable
 
 ## Universes
 
-* Wing Commander
-* Babylon 5
-* EVE Online
-* Freelancer
+* Wing Commander: http://www.wcnews.com/ships/armadaconfed.shtml
+* Babylon 5: http://www.shipschematics.net/b5/
+* EVE Online: https://wiki.eveonline.com/en/wiki/Item_Database:Ships
+* Freelancer: http://www.discoverygc.com/wiki/Ship_Portal
 * Star Trek
 * Star Wars
 * Conflict Freespace
