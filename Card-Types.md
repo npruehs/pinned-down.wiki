@@ -2,7 +2,7 @@ Each card has a _name_, a _picture_ and a _type_. The different card types are e
 
 Most cards have a _threat_ value indicated at the top-left corner. If players play any card, they have to add that amount of threat tokens to the threat pool. This threat is used for determining the strength of the opposition they have to face during the attack phase.
 
-The top-right corner of the card features the _affiliation icon_ of the affiliation the card belongs to. Players can mix the cards of all affiliations if they want to; however, most cards of an affiliation affect only that affiliation.
+The top-right corner of the card features the _affiliation icon_ of the affiliation the card belongs to. The affiliation of the draw deck and character cards must match the affiliation of the flagship.
 
 The _card lore_, _index_ and _copyright note_ have no effect on the game.
 
