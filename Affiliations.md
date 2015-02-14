@@ -43,5 +43,5 @@ The whole fleet is supported by the men and women aboard the green wing's ships
 ![EVE Online Inquisitor](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/800px-Inquisitor1.jpg)
 ![EVE Online Malediction](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/800px-Malediction1.jpg)
 ![Star Trek Klingon Vor'Cha](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/IKS_Bortas_in_orbit_of_Qonos.jpg)
-![https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/Jem'Hadar_battle_cruiser.jpg](Star Trek Jem'Hadar Battleship)
+![https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/Jem_Hadar_battle_cruiser.jpg](Star Trek Jem'Hadar Battleship)
 ![Freespace Moloch](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/Scvmoloch-old.jpg)
