@@ -9,7 +9,7 @@ Players may do each of the following things, in any order:
 
 # Attack Phase
 
-At the beginning of the attack phase, add threat equal to the distance of each location and one threat for each player starship on the table.
+At the beginning of the attack phase, add threat equal to the distance of each location and one threat for each player starship on the table (without Cloaking).
 
 Then, the players reveal cards from the top of the attack deck, one at a time, removing their cost from the threat pool. If a card is revealed the cost of which exceeds the number of tokens in the threat pool, the card is ignored and discarded, and the players stop revealing cards.
 
