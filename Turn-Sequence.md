@@ -31,7 +31,9 @@ The players resolve all fights, one at a time, in an order decided by them. Each
 
 # Jump Phase
 
-All players add threat equal to their starships' upkeep values (see [Upkeep](https://github.com/npruehs/pinned-down/wiki/Keywords#upkeep)).
+If the total distance covered by the players is ten or higher, the players win the game.
+
+Otherwise, all players add threat equal to their starships' upkeep values (see [Upkeep](https://github.com/npruehs/pinned-down/wiki/Keywords#upkeep)).
 
 After that, the players reveal the top two cards of the location deck and pick one location to jump to. The picked location is referred to as the _current location_ of the player fleet, and its game text takes effect immediately, replacing the game text of the previous location. The other location card is put beneath the location deck.
 
@@ -40,5 +42,3 @@ Each player draws a card.
 After that, all enemy ships are discarded. Add (1) for each enemy ship discarded this way.
 
 All tokens in the threat pool remain.
-
-If the total distance covered by the players is ten or higher, the players win the game.
