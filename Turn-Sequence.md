@@ -35,7 +35,7 @@ All players add threat equal to their starships' upkeep values (see [Upkeep](htt
 
 After that, the players reveal the top two cards of the location deck and pick one location to jump to. The picked location is referred to as the _current location_ of the player fleet, and its game text takes effect immediately, replacing the game text of the previous location.
 
-Each player may discard any card and then draws cards until he or she has at least four cards in the hand.
+Each player draws a card.
 
 After that, all enemy ships are discarded. All tokens in the threat pool remain.
 
