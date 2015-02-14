@@ -37,6 +37,8 @@ After that, the players reveal the top two cards of the location deck and pick o
 
 Each player draws a card.
 
-After that, all enemy ships are discarded. All tokens in the threat pool remain.
+After that, all enemy ships are discarded. Add (1) for each enemy ship discarded this way.
+
+All tokens in the threat pool remain.
 
 If the total distance covered by the players is ten or higher, the players win the game.
