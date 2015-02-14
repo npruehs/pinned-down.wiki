@@ -25,9 +25,9 @@ Players assign their starships to the attackers according to the following rules
 
 The players resolve all fights, one at a time, in an order decided by them. Each fight is resolved in a dedicated fight phase.
 
-* If the total power of all player ships is greater than the total power of the enemy ships, the players win and the enemy ships are discarded.
-* If the total power of the player ships is less than or equal to the total power of the enemy ones, all player ships in that fight are _damaged_: For each ship damaged this way, the players draw a cards from the damage deck. These cards take effect immediately. If the total number of characters and/or equipment cards exceeds a damaged ship's capacity, they have to be discarded at random until the capacity restrictions are met again. Damage cards remain until the ship is repaired. As soon as the structure of a ship is reduced to 0, it is destroyed.
-* If the total power of the enemy ships in a fight is at least double the total power of the player ones, the players are _overpowered_ and all of their ships participating in that fight are destroyed immediately.
+* If the total power of the player ship is greater than the power of the enemy ship, the player wins and the enemy ship is discarded.
+* If the total power of the player ship is less than or equal to the total power of the enemy ones, the player ship in that fight is_damaged_: The player draws a card from the damage deck and attached it to his or her starship. This cards take effect immediately. Damage cards remain until the ship is repaired. As soon as the structure of a ship is reduced to 0, it is destroyed.
+* If the total power of the enemy ship in a fight is at least double the total power of the player ones, the player is _overpowered_ and their ship is destroyed immediately.
 
 # Jump Phase
 
