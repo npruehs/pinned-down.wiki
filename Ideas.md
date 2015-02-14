@@ -121,3 +121,6 @@ Raid + Boss (Superweapon? –ship?) + Escort Ships ----> Objective Cards
 * Reactor: Doesn’t cause damage. Can’t be assigned while there are any shield generators.
 * Sensors: Doesn’t cause damage. All Beam Weapons are Power +2.
 * Beam Weapons: Power 6.
+
+TIE Fighter Mission Types
+
