@@ -17,9 +17,9 @@ Then, the players reveal cards from the top of the attack deck, one at a time, r
 
 Players assign their starships to the attackers according to the following rules:
 
-* Every player starship must be assigned to defend against an attacker.
-* If the number of player starships exceeds the number of attackers, the remaining player ships may be assigned to join any fight, summing up their power.
-* If the number of attackers exceeds the number of player starships, the remaining enemy ships have to be assigned to join any fight the players are not already overpowered in, summing up their power.
+* If there are more enemy ships than player ships, every player starship must be assigned to defend against an attacker.
+* If there are more player ships than enemy ships, every enemy starship must be assigned to attack against an defender.
+* Players are not allowed to assign a starship to an enemy starship, if there's at least one other unassigned enemy starship with higher power.
 
 # Fight Phase
 
