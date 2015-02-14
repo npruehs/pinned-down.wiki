@@ -1,4 +1,4 @@
-# Terran
+# Terran Republic
 
 ## Affiliations
 
@@ -42,15 +42,17 @@ The main tasks of purple wing are recon and covert ops. Their ships excel at sco
 
 Terran starships classifications go back to the old ship classes back on Earth. Known classes include:
 
-* Frigate (TFS)
-* Interdictor (TIS)
-* Battleship (TBS)
+* Frigate (TRF)
+* Interdictor (TRF)
+* Battleship (TRB)
 
-Ship class abbreviations are build by prefixing a 'T' for Terran and suffixing a 'S' for ship.
+Ship class abbreviations are build by prefixing a 'T' for Terran and 'R' for Republic.
 
+# Dra'tar Empire
 
-# Dra'tar
-## Mood Pictures
+## Starships
+
+### Mood Pictures
 
 ![EVE Online Coercer](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/800px-Coercer1.jpg)
 ![EVE Online Executioner](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/800px-Executioner1.jpg)
@@ -59,3 +61,14 @@ Ship class abbreviations are build by prefixing a 'T' for Terran and suffixing a
 ![Star Trek Klingon Vor'Cha](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/IKS_Bortas_in_orbit_of_Qonos.jpg)
 ![Star Trek Jem'Hadar Battleship](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/Jem_Hadar_battle_cruiser.jpg)
 ![Freespace Moloch](https://github.com/npruehs/pinned-down/blob/master/Media/Images/Wiki/Mood/Enemy/Scvmoloch-old.jpg)
+
+### Ship Classifications
+
+Dra'tar starships classifications have been chosen by Terran intelligence to match their appearance. Known classes include:
+
+* Swarm Frigate (DSF)
+* Assault Frigate (DAF)
+* Assault Cruiser (DAC)
+* Behemoth (DB)
+
+Ship class abbreviations are build by prefixing a single 'D' for Dra'tar.
