@@ -4,10 +4,8 @@ All players play simultaneously.
 
 Players may do each of the following things, in any order:
 
-* Deploy characters, starships and/or equipment, adding threat.
 * Play effects and handle them, adding threat.
-* Move characters and/or equipment between starships.
-* Use special powers of any characters, starships and/or equipment cards.
+* Use special powers of any character or starship cards.
 
 # Jump Phase
 
