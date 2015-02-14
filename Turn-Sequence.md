@@ -33,7 +33,7 @@ The players resolve all fights, one at a time, in an order decided by them. Each
 
 All players add threat equal to their starships' upkeep values (see [Upkeep](https://github.com/npruehs/pinned-down/wiki/Keywords#upkeep)).
 
-After that, the players reveal the top two cards of the location deck and pick one location to jump to. The picked location is referred to as the _current location_ of the player fleet, and its game text takes effect immediately, replacing the game text of the previous location.
+After that, the players reveal the top two cards of the location deck and pick one location to jump to. The picked location is referred to as the _current location_ of the player fleet, and its game text takes effect immediately, replacing the game text of the previous location. The other location card is put beneath the location deck.
 
 Each player draws a card.
 
