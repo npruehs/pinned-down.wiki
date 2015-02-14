@@ -1,8 +1,9 @@
 # Add or Remove (x)
 Every time a card tells a player to _add (x)_ or _remove (x)_, he or she adds or removes x tokens to or from the threat pool.
 
-# Playing From The Draw Deck
-If a player is allowed to _play a card from the draw deck_, he or she looks through their deck for a copy of that card, puts that card into play adding its cost to the threat pool, and shuffles his or her deck afterwards.
+# Playing For Free
+
+If a player is allowed to _play a card for free_, he or she plays that card without adding its threat to the threat pool.
 
 # Overload
 
