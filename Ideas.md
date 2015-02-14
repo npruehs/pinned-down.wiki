@@ -78,6 +78,18 @@
 * insidious
 * Vigilance
 * Impasse
+* No Mercy
+* On The Brink of Despair
+* Weary
+* Where It Hurts Most
+* Modulate Weapons (Blue Wing Effect - Power +2 (or +4 if you have 3 or more cards in hand).
+* Despair
+* Doom
+* Fear
+* Hide & Seek (Purple Wing Effect - Remove (2).
+* Captain Downs
+* Superiority
+* Unity
 
 Fantasy Creatures as ship names
 
