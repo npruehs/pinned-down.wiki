@@ -152,3 +152,14 @@ The terms battle destiny and upkeep are borrowed from the Star Wars Customizable
 * IKC - Imperial Klingon Cruiser (Star Trek)
 * GTC - Galactic Terran Cruiser (Freespace)
 * SC - Shivan Cruiser (Freespace)
+
+## Empire Designations
+
+* Federation (Star Trek)
+* Republic (Babylon 5)
+* Regime (Babylon 5)
+* League (Babylon 5)
+* Empire (Star Wars)
+* Collective (Star Trek)
+* Alliance (Star Trek)
+* Dominion (Star Trek)
