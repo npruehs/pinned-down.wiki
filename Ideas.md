@@ -91,6 +91,8 @@
 * Superiority
 * Unity
 * Pitiva Nebula
+* Call for Reinforcements (Add (x)).
+* That Was Close (Free is power is equal. Power +1. Don't discard enemy).
 
 Fantasy Creatures as ship names
 
