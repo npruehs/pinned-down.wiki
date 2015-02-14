@@ -23,4 +23,4 @@ The _upkeep_ value of each player ship is added to the threat pool at the beginn
 
 # Cloaking
 
-At the beginning of the attack phase, any number of ships with _cloaking_ may choose not to participate in any fights.
+Ships with _cloaking_ don't add threat during the attack phase.
