@@ -20,13 +20,13 @@ The terms battle destiny and upkeep are borrowed from the Star Wars Customizable
 
 ## Universes
 
-* Wing Commander: http://www.wcnews.com/ships/armadaconfed.shtml
-* Babylon 5: http://www.shipschematics.net/b5/
-* EVE Online: https://wiki.eveonline.com/en/wiki/Item_Database:Ships
-* Freelancer: http://www.discoverygc.com/wiki/Ship_Portal
+* Wing Commander
+* Babylon 5
+* EVE Online
+* Freelancer
 * Star Trek
 * Star Wars
-* Conflict Freespace: http://www.hard-light.net/wiki/index.php/FreeSpace_2_Ship_Database
+* Conflict Freespace
 * Battlestar Galactica
 * Master of Orion
 
@@ -135,3 +135,20 @@ The terms battle destiny and upkeep are borrowed from the Star Wars Customizable
 * SILICOIDS
 * TRILARIANS
 * KLACKONS
+
+## Ships
+
+* Wing Commander: http://www.wcnews.com/ships/armadaconfed.shtml
+* Babylon 5: http://www.shipschematics.net/b5/
+* EVE Online: https://wiki.eveonline.com/en/wiki/Item_Database:Ships
+* Freelancer: http://www.discoverygc.com/wiki/Ship_Portal
+* Conflict Freespace: http://www.hard-light.net/wiki/index.php/FreeSpace_2_Ship_Database
+* Battlestar Galactica
+
+## Ship Class Abbreviations
+
+* TCS - Terran Capital Ship (Wing Commander)
+* USS - United Stars Ships (Star Trek)
+* IKC - Imperial Klingon Cruiser (Star Trek)
+* GTC - Galactic Terran Cruiser (Freespace)
+* SC - Shivan Cruiser (Freespace)
