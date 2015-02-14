@@ -8,25 +8,17 @@ The _card lore_, _index_ and _copyright note_ have no effect on the game.
 
 # Characters
 
-Characters can be deployed to any starship of any player's fleet and provide special abilities like playing cards from the draw deck or retrieving cards from the discard pile. They can move to any other player starship on the table.
+Characters provide special abilities like playing cards from the draw deck or retrieving cards from the discard pile.
 
 Some characters are _captains_ of specific starships: They increase the power of their ships by two while aboard.
 
 # Effects
 
-Effects may be played at any time if they don't add threat. Effects with a threat value greater than zero may only be played during the main phase.
-
-All effects take effect immediately and are discarded afterwards, unless they state otherwise.
-
-# Equipment
-
-Just like characters, equipment cards can be deployed to any starship of a player's fleet, and they can move to any other player starship. They usually enhance the ship they're aboard in some way.
+Effects may be played during the phase specified by the card text. All effects take effect immediately and are discarded afterwards, unless they state otherwise.
 
 # Starships
 
-Starships are required to face the enemy attacks every turn. They use their _power_ value to fight against attacking ships during the attack phase. Starships can carry the number of characters and/or equipment cards specified by their _capacity_ value.
-
-No player may have more than three starships in play at any time.
+Starships are required to face the enemy attacks every turn. They use their _power_ value to fight against attacking ships during the attack phase.
 
 # Locations
 
