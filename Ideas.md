@@ -78,7 +78,7 @@
 * insidious
 * Vigilance
 * Impasse
-* No Mercy
+* No Mercy (Damaged ships are power -1).
 * On The Brink of Despair
 * Weary
 * Where It Hurts Most
@@ -90,6 +90,7 @@
 * Captain Downs
 * Superiority
 * Unity
+* Pitiva Nebula
 
 Fantasy Creatures as ship names
 
