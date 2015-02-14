@@ -60,4 +60,5 @@ modify the attacker's threat costs.
 * Equipment has been removed from the game. Equipment effects have been moved to Character and Effect cards to reduce overall game complexity.
 * Characters are played at the very beginning of the game. Starships have been removed from player decks. This is because playing characters, starships or equipment cards never actually was an interesting decision to make.
 * Consequently, deck size has been reduced from a minimum of 30 cards to exactly 20 cards. Players draw only one card per turn.
+* Assignment and fight rules have been updated to match the overall reduces number of ships in play.
 * Jump Phase is now the last turn phase. This is easier to explain by lore, and reduces the number of different turn phases by one.
