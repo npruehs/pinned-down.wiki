@@ -1,4 +1,6 @@
-## Survey
+## Game
+
+### Survey
 
 * (1) Dark Solar
 * (3) Outgunned
@@ -7,7 +9,7 @@
 
 Source: https://docs.google.com/spreadsheets/d/1KiZKiH8uNEmYerd270p1Lv_IpHNif6tduTwQ4LaDCb4/edit#gid=1557126515
 
-## Discussion
+### Discussion
 
 * Mir ist noch "Space Armada" eingefallen, da es ein bisschen den Koopgedanken hervorhebt 
 * Pinned down hat nicht so einen guten klang imho. Outgunned verbinde ich aber sofort mit Waffen - passt das zu deinem Spiel?
@@ -50,3 +52,37 @@ Danke für euer ausführliches Feedback!! Diese Woche ist schon voll bis unter d
 * ... vergiss nicht Kim Kardashian auf dem Cover!
 * mit miley cyrus zusammen 
 * Lass dir echt zeit mit dem namen. Der Name sollte die Essenz des Spieles einfangen und trotzdem gut klingen. Pinned down klingt echt nicht gut.
+
+## Enemy Race
+
+### Survey
+
+* (24) Dra'tar
+* (4) Arra'tan
+* (4) Caamar
+* (1) Ama'thar
+
+Source: https://www.facebook.com/groups/529178963808055/permalink/839161159476499/?qa_ref=pp&comment_id=839585352767413&offset=0&total_comments=29
+
+### Discussion
+
+* I would rather suggest to create a name thats not completly fantasy but has a real word in origin. This would allow the reader to see what this races main characteristcs is - like the Necromongers (Riddick) 
+* always prefered innocuous names that dont always overtly sound menacing.
+* The whole Dra has been over used. I suppose there's a good reason for it but...
+* I agree with Julian Broich. With out context, they all sound more silly than menacing.
+* Start by coming up with a planet name and base the race name after the planet.
+* I think Dra kinda reminds me of Dragon, Draconian, Dracula, Draco... it just seemed like I'd seen it in many books and movies
+* Example- Venusian are from Venus. Martians from Mars. Andromedans from Andromeda.
+* And humans are from Earth...no wait, that's earthlings. Terrans are from Terra. hehehe
+* Earthlings. Duh
+* But yeah terrans because I assume extra terrestrials would go by Latin.
+* Species name is also a good starting place. I once came up with an alien race which were essentially 4 foot ants which evolved the ability to travel through space (they weren't intelligent like Zerg, they simply evolved on a planet that had lost it's atmosphere), that were called Exoformicidae.
+* Wouldn't humans be Tellusians seeing how our planet is named Tellus?
+* Tellus is a pretty uncommon name. Terra or Gaia would be more accurate.
+* Tellusians or Gaians
+* Well, I guess technically the most accurate scientific name would be "Sol d".
+* first: Ama'thar is referencial to star wars. second: more or less, Harsh short sounds make more terrifying names, plus easier to scream out loud.
+* apostrophes in names are annoying.
+* Look into black speech from lord of the rings, it has some interesting phonetics for evil stuff.
+* google city of amathar. I found it after i read this post because it reminded me of star wars xD
+* Nick prühs, it's hard to say. The original Star Trek show and most of the Star Wars movies as with those names were made up before I was born so when I was first exposed to them I was already aware of the context. However, I would say that I've found the names in the more recent Star Wars stuff to be VERY silly.
