@@ -6,7 +6,6 @@
 * Liberty
 * Fate
 * Destiny
-* Fate
 * Flight Training
 * On Razor's Edge
 * Inheritance
