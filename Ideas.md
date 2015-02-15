@@ -82,7 +82,7 @@
 * On The Brink of Despair
 * Weary
 * Where It Hurts Most
-* Modulate Weapons (Blue Wing Effect - Power +2 (or +4 if you have 3 or more cards in hand).
+* Modulate Weapons
 * Despair
 * Doom
 * Fear
