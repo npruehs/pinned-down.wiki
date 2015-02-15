@@ -33,7 +33,6 @@
 * Diversification
 * At The End Of The Food Chain
 * they're up to something
-* Good As New
 * War Room
 * One In A Million
 * There Is Too Many Of 'Em
@@ -44,7 +43,6 @@
 * Oath
 * Dawn
 * Leap of Faith
-* No Second Guessing
 * Full Circle
 * Good Hunting
 * Cargo Bay
@@ -55,7 +53,6 @@
 * Aftermath
 * Belay That Order
 * Debris
-* Target Eliminated
 * Blockade Runner
 * It’s A Trap: When this card is revealed…
 * Lion At The Door
