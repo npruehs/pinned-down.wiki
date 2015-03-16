@@ -1,7 +1,7 @@
 * **Bin.** Contains all compiled binaries in subfolders of structure $(Platform)\$(Configuration)\$(MSBuildProjectName)\
 * **Documents.** Project documentation, such as card lists and rule books.
 * **Media.** Raw game media, such as image source files (PSDs).
-* **Obj.** Contains all temporary compiler output files in subfolders of structure $(Platform)\$(Configuration)\$(MSBuildProjectName)\
+* **Obj.** Contains all intermediate compiler output files in subfolders of structure $(Platform)\$(Configuration)\$(MSBuildProjectName)\
 * **Source.** Contains all source and header files, project and solution files, and static analysis project files.
 
 ## Why is there no Project folder?
