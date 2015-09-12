@@ -128,8 +128,13 @@ TIE Fighter Mission Types
 
 ## Story
 
-What are the odds of us not being alone?
-What have I done?
-You dare enter our domain
-Father & Daughter
-Well-known quotes (Shakespeare, Saint-Ecupery, Homer)
+* What are the odds of us not being alone?
+* What have I done?
+* You dare enter our domain
+* Father & Daughter
+* Well-known quotes (Shakespeare, Saint-Ecupery, Homer)
+
+## Affiliations
+
+* Starfighters
+* Psi-Corp
