@@ -91,6 +91,13 @@
 * That Was Close (Free is power is equal. Power +1. Don't discard enemy).
 * Ms. Mullen
 * Eyes and Ears
+* In god we trust
+* Silver Star
+* Ranks
+* Captain on the Bridge
+* Assume Tactial Formation
+* Semper Fidelis
+
 
 ## Mechanics
 
@@ -125,4 +132,4 @@ What are the odds of us not being alone?
 What have I done?
 You dare enter our domain
 Father & Daughter
-Well-known quotes (Shakespeare)
+Well-known quotes (Shakespeare, Saint-Ecupery, Homer)
