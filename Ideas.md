@@ -97,7 +97,7 @@
 * Captain on the Bridge
 * Assume Tactial Formation
 * Semper Fidelis
-
+* Bad News
 
 ## Mechanics
 
