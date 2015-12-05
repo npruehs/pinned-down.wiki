@@ -98,6 +98,7 @@
 * Assume Tactial Formation
 * Semper Fidelis
 * Bad News
+* Vanguard
 
 ## Mechanics
 
