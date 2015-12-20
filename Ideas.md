@@ -99,6 +99,7 @@
 * Semper Fidelis
 * Bad News
 * Vanguard
+* Damage Report
 
 ## Mechanics
 
