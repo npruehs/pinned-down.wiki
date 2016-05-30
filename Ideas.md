@@ -100,6 +100,8 @@
 * Bad News
 * Vanguard
 * Damage Report
+* Brace For Impact
+* As You Were
 
 ## Mechanics
 
