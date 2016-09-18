@@ -104,6 +104,7 @@
 * As You Were
 * S.O.S.! S.O. ...
 * We're In Position!
+* Valiance
 
 ## Mechanics
 
