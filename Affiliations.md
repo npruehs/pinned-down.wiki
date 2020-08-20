@@ -49,7 +49,7 @@ Purple Wing starship names are inspired by fantasy creatures, such as Pegasus or
 Terran starships classifications go back to the old ship classes back on Earth. Known classes include:
 
 * Frigate (TRF)
-* Interdictor (TRF)
+* Interdictor (TRI)
 * Battleship (TRB)
 
 Ship class abbreviations are build by prefixing a 'T' for Terran and 'R' for Republic.
