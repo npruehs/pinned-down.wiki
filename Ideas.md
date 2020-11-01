@@ -105,6 +105,7 @@
 * S.O.S.! S.O. ...
 * We're In Position!
 * Valiance
+* nefarious
 
 ## Mechanics
 
