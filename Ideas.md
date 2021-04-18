@@ -106,6 +106,7 @@
 * We're In Position!
 * Valiance
 * nefarious
+* Panic
 
 ## Mechanics
 
